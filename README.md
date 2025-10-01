@@ -1,14 +1,4 @@
-# Application Name: AIWell
-
-## Group Members
-
-- **Efe Kağan Yenice (34470)**
-- **Utku Özer (32310)**
-- **Mustafa Bozyel (32417)**
-- **Ömer Mert Özel (31998)**
-- **Kerem Fırat (32152)**
-
----
+# AIWell
 
 ## Main Purpose
 
